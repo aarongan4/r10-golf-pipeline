@@ -1,0 +1,23 @@
+# Secrets - NEVER commit these
+.env
+*.json.key
+credentials*.json
+service-account*.json
+
+# Data (your raw launch monitor exports stay local; commit only anonymized samples in data/sample)
+data/raw/
+data/processed/
+data/quarantine/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Airflow / Docker
+logs/
+airflow.db
+pgdata/
+
+.DS_Store

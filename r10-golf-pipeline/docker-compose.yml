@@ -1,0 +1,13 @@
+# Phase 0: local PostgreSQL. Airflow gets added in Phase 0/1
+# (start from the official Airflow docker-compose file and merge it in).
+services:
+  postgres:
+    image: postgres:16
+    env_file: .env
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d:ro
+volumes:
+  pgdata:
