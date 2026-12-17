@@ -5,8 +5,6 @@ Export 3-4 sessions from the Garmin Golf app (open a session > share icon) and r
 - Known quirks (commas in club names, missing fields, no range name)
 - Anything that differs between sessions
 
-## File Format
-
 ## File format
 - Exported from the Garmin Golf app (open a session, tap share, send to Google Drive)
 - UTF-8 with BOM, so files must be read with `utf-8-sig`
